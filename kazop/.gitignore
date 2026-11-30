@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.env
+*.log
+reports/*.md
+reports/*.csv
+reports/*.txt
+reports/*.sql
+data/kazop_config.json
+.vscode/
+.idea/
